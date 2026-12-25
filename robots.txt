@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aliseohub.github.io/developnow.github.io/sitemap.xml
+Sitemap: https://aliseohub.github.io/sitemap.xml
